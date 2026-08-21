@@ -1,0 +1,11 @@
+[build]
+  command = "bun run build"
+  publish = "dist"
+
+[functions]
+  directory = ".netlify/v1/functions"
+  node_bundler = "esbuild"
+
+# TanStack Start / Nitro's "netlify" preset already emits the correct
+# _redirects / edge routing for the SSR function under .netlify/v1/,
+# so no manual [[redirects]] block is needed here.
